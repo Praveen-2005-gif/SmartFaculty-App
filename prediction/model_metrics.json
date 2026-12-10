@@ -1,0 +1,8 @@
+{
+  "accuracy": 88.25,
+  "precision": 84.62,
+  "recall": 89.02,
+  "f1_score": 86.76,
+  "estimators": 120,
+  "training_samples": 1600
+}

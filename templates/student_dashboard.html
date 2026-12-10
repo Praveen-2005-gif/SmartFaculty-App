@@ -1,0 +1,149 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="row g-4">
+    <div class="col-lg-5">
+        <div class="card p-3 mb-4">
+            <h5 class="fw-bold mb-3">Live Faculty Availability</h5>
+            <table class="table table-sm align-middle">
+                <thead>
+                    <tr><th>Faculty</th><th>Branch</th><th>Cabin</th><th>Status</th></tr>
+                </thead>
+                <tbody>
+                {% for f in faculties %}
+                    <tr>
+                        <td>
+                            <div class="d-flex align-items-center gap-2">
+                                {% if f.photo %}<img src="{{ f.photo.url }}" alt="{{ f.name }}" class="rounded-circle" style="width:42px;height:42px;object-fit:cover">{% endif %}
+                                <div><strong>{{ f.name }}</strong><br><small class="text-muted">{{ f.department }}</small>
+                                {% if f.college_email %}<br><small><a href="mailto:{{ f.college_email }}">{{ f.college_email }}</a></small>{% endif %}</div>
+                            </div>
+                        </td>
+                        <td>{{ f.branch }}</td>
+                        <td>{{ f.cabin_no }}</td>
+                        <td>
+                            <span class="badge {% if f.current_status == 'Available' %}badge-available{% else %}badge-busy{% endif %}">
+                                {{ f.current_status }}
+                            </span>
+                        </td>
+                    </tr>
+                {% empty %}
+                    <tr><td colspan="4" class="text-muted">No faculty records found yet.</td></tr>
+                {% endfor %}
+                </tbody>
+            </table>
+        </div>
+
+        <div class="card p-3">
+            <h5 class="fw-bold mb-3">Book Cabin Appointment</h5>
+            {% if student_profile.photo %}<img src="{{ student_profile.photo.url }}" alt="Student profile photo" class="rounded-circle mb-2" style="width:72px;height:72px;object-fit:cover">{% endif %}
+            {% if student_profile.email %}<p class="small text-muted">{{ student_profile.email }}</p>{% endif %}
+            <p class="small text-muted">Submitting a request sends a pending notification to the selected faculty member.</p>
+            <form method="POST">
+                {% csrf_token %}
+                <div class="mb-2"><input type="text" class="form-control" value="{{ request.user.get_full_name }}" aria-label="Student name" readonly></div>
+                <div class="mb-2"><input type="text" class="form-control" value="{{ student_profile.usn }}" aria-label="Student USN" readonly></div>
+                {% if student_profile.university_seat_number %}<div class="mb-2"><input type="text" class="form-control" value="{{ student_profile.university_seat_number }}" aria-label="University seat number" readonly></div>{% endif %}
+                <div class="mb-2">
+                    <select name="faculty_id" class="form-select" required>
+                        {% for f in faculties %}<option value="{{ f.id }}">{{ f.name }} ({{ f.cabin_no }})</option>{% endfor %}
+                    </select>
+                </div>
+                <div class="row g-2 mb-2">
+                    <div class="col-6"><input type="date" name="date" class="form-control" required></div>
+                    <div class="col-6">
+                        <select name="time_slot" class="form-select">
+                            {% for slot in time_slots %}<option value="{{ slot }}">{{ slot }}</option>{% endfor %}
+                        </select>
+                    </div>
+                </div>
+                <div class="mb-3"><textarea name="purpose" class="form-control" rows="2" placeholder="Reason for visit" required></textarea></div>
+                <button type="submit" class="btn btn-primary w-100">Request Slot</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="col-lg-7">
+        <div class="card p-3 mb-4">
+            <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+                <h5 class="fw-bold mb-0">ML Availability Prediction Dashboard</h5>
+                <form method="GET" class="d-flex gap-2">
+                    <select name="faculty_id" class="form-select form-select-sm" onchange="this.form.submit()">
+                        {% for f in faculties %}
+                            <option value="{{ f.id }}" {% if f.id == selected_faculty_id %}selected{% endif %}>{{ f.name }}</option>
+                        {% endfor %}
+                    </select>
+                    <select name="day" class="form-select form-select-sm" onchange="this.form.submit()">
+                        <option value="0" {% if selected_day == 0 %}selected{% endif %}>Monday</option>
+                        <option value="1" {% if selected_day == 1 %}selected{% endif %}>Tuesday</option>
+                        <option value="2" {% if selected_day == 2 %}selected{% endif %}>Wednesday</option>
+                        <option value="3" {% if selected_day == 3 %}selected{% endif %}>Thursday</option>
+                        <option value="4" {% if selected_day == 4 %}selected{% endif %}>Friday</option>
+                    </select>
+                </form>
+            </div>
+
+            <div class="mb-3">
+                <h6 class="text-uppercase text-muted small fw-bold">Top Recommended Meeting Slots</h6>
+                <div class="row g-2">
+                    {% for rec in ml_data.recommended_slots %}
+                    <div class="col-md-4">
+                        <div class="p-2 border rounded bg-light text-center">
+                            <div class="fw-bold text-primary">{{ rec.slot }}</div>
+                            <span class="badge bg-success">{{ rec.probability }}% Free</span>
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+
+            <div class="mb-3">
+                <h6 class="text-uppercase text-muted small fw-bold">Slot-by-Slot Predicted Availability (%)</h6>
+                <canvas id="slotChart" height="120"></canvas>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<div class="card p-3 mt-4">
+    <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
+        <h2 class="h5 fw-bold mb-0">My appointment requests</h2>
+        <span class="small text-muted">Faculty responses will appear here.</span>
+    </div>
+    <div class="table-responsive">
+        <table class="table align-middle mb-0">
+            <thead>
+                <tr><th>Faculty</th><th>Date and time</th><th>Purpose</th><th>Status / notification</th></tr>
+            </thead>
+            <tbody>
+            {% for appointment in appointments %}
+                <tr>
+                    <td>{{ appointment.faculty.name }}</td>
+                    <td>{{ appointment.date }}<br><small class="text-muted">{{ appointment.time_slot }}</small></td>
+                    <td>{{ appointment.purpose }}</td>
+                    <td>
+                        {% if appointment.status == 'Pending' %}
+                            <span class="badge text-bg-warning">Pending</span><br><small>Waiting for faculty response</small>
+                        {% elif appointment.status == 'Approved' %}
+                            <span class="badge text-bg-success">Approved</span>
+                        {% else %}
+                            <span class="badge text-bg-secondary">Rejected</span>
+                        {% endif %}
+                    </td>
+                </tr>
+            {% empty %}
+                <tr><td colspan="4" class="text-muted">No active appointment notifications.</td></tr>
+            {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+    const slotLabels = [{% for s in ml_data.slot_predictions %}"{{ s.slot }}"{% if not forloop.last %}, {% endif %}{% endfor %}];
+    const slotProbs = [{% for s in ml_data.slot_predictions %}{{ s.probability }}{% if not forloop.last %}, {% endif %}{% endfor %}];
+    initDashboardCharts(slotLabels, slotProbs);
+</script>
+{% endblock %}

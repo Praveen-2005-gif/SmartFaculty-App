@@ -1,0 +1,60 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-12">
+        <div class="auth-layout">
+            <section class="auth-intro">
+                <div class="auth-brand-mark">FS</div>
+                <p class="auth-eyebrow">SMART FACULTY TRACKER</p>
+                <h1>Make every campus connection count.</h1>
+                <p class="auth-lead">Check faculty availability, find a good time to meet, and keep appointments organized in one place.</p>
+                <div class="auth-highlights">
+                    <span><i>01</i> Live availability</span>
+                    <span><i>02</i> Smarter meeting slots</span>
+                    <span><i>03</i> Simple appointment requests</span>
+                </div>
+                <div class="auth-orbit orbit-one"></div>
+                <div class="auth-orbit orbit-two"></div>
+            </section>
+
+            <section class="auth-form-panel">
+                <div class="auth-form-inner">
+                    <span class="auth-kicker">{% if portal_role == 'admin' %}ADMIN PORTAL{% elif portal_role == 'faculty' %}FACULTY PORTAL{% elif portal_role == 'student' %}STUDENT PORTAL{% else %}WELCOME BACK{% endif %}</span>
+                    <h2>{% if portal_role == 'admin' %}Administrator sign in{% elif portal_role == 'faculty' %}Faculty sign in{% elif portal_role == 'student' %}Student sign in{% else %}Sign in to FacultySync{% endif %}</h2>
+                    <p class="text-muted mb-4">Use your account details to continue.</p>
+                    <form method="post">
+                        {% csrf_token %}
+                        <div class="mb-3">
+                            <label class="form-label" for="username">{% if portal_role == 'student' %}Student AUID{% elif portal_role == 'faculty' %}Faculty ID{% else %}Username{% endif %}</label>
+                            <input class="form-control form-control-lg" id="username" name="username" autocomplete="username" placeholder="{% if portal_role == 'student' %}Enter your AUID{% elif portal_role == 'faculty' %}Enter your Faculty ID{% else %}Enter your username{% endif %}" required autofocus>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label" for="password">Password</label>
+                            <input class="form-control form-control-lg" type="password" id="password" name="password" autocomplete="current-password" placeholder="Enter your password" required>
+                        </div>
+                        <button class="btn btn-primary btn-lg w-100 auth-submit" type="submit">Sign in <span aria-hidden="true">&rarr;</span></button>
+                    </form>
+
+                    {% if portal_role == 'admin' %}
+                    <div class="auth-account-help demo-admin-help">
+                        <div><span class="role-dot role-admin"></span><p><strong>Administrator</strong><br>Username: <code>admin</code> &nbsp; Initial password: <code>acharya12345</code><br>Change the password after signing in.</p></div>
+                    </div>
+                    {% elif portal_role == 'faculty' %}
+                    <div class="auth-account-help">
+                        <div><span class="role-dot role-faculty"></span><p><strong>Faculty</strong><br>Username: your Faculty ID<br>Initial password: <code>acharya12345</code>. Change it after signing in.</p></div>
+                    </div>
+                    {% elif portal_role == 'student' %}
+                    <p class="auth-signup">New student? <a href="{% url 'register_student' %}">Create an account <span aria-hidden="true">&rarr;</span></a></p>
+                    {% else %}
+                    <div class="auth-account-help">
+                        <div><span class="role-dot role-admin"></span><p><strong>Administrator</strong><br>Use <code>admin</code> with the initial password <code>acharya12345</code> from the Admin Portal.</p></div>
+                        <div><span class="role-dot role-faculty"></span><p><strong>Faculty</strong><br>Use your Faculty ID as username and <code>acharya12345</code> as the initial password.</p></div>
+                    </div>
+                    <p class="auth-signup">New student? <a href="{% url 'register_student' %}">Create an account <span aria-hidden="true">&rarr;</span></a></p>
+                    {% endif %}
+                </div>
+            </section>
+        </div>
+    </div>
+</div>
+{% endblock %}

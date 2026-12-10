@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-12">
+        <div class="auth-layout auth-layout-register">
+            <section class="auth-intro">
+                <div class="auth-brand-mark">FS</div>
+                <p class="auth-eyebrow">FACULTY ONBOARDING</p>
+                <h1>Your faculty profile is ready.</h1>
+                    <p class="auth-lead">Ask your administrator for your Faculty ID and one-time registration code. Register with your college email.</p>
+                <div class="auth-highlights">
+                    <span><i>01</i> Verify the admin-created profile</span>
+                    <span><i>02</i> Use your college email</span>
+                    <span><i>03</i> Manage availability and requests</span>
+                </div>
+                <div class="auth-orbit orbit-one"></div><div class="auth-orbit orbit-two"></div>
+            </section>
+            <section class="auth-form-panel">
+                <div class="auth-form-inner">
+                    <span class="auth-kicker">CREATE FACULTY LOGIN</span>
+                    <h2>Complete registration</h2>
+                    <form method="post" enctype="multipart/form-data">
+                        {% csrf_token %}
+                        <div class="mb-3"><label class="form-label" for="faculty_id">Faculty ID</label><input class="form-control" id="faculty_id" name="faculty_id" required></div>
+                        <div class="mb-3"><label class="form-label" for="registration_code">One-time code from admin</label><input class="form-control" id="registration_code" name="registration_code" required></div>
+                        <div class="mb-3"><label class="form-label" for="college_email">College email</label><input class="form-control" type="email" id="college_email" name="college_email" autocomplete="username" placeholder="name@acharya.ac.in" pattern=".+@acharya\.ac\.in" required></div>
+                        <div class="mb-3"><label class="form-label" for="photo">Profile photo</label><input class="form-control" type="file" id="photo" name="photo" accept="image/*"></div>
+                        <div class="mb-3"><label class="form-label" for="password">Choose password (8+ characters)</label><input class="form-control" type="password" id="password" name="password" autocomplete="new-password" minlength="8" required></div>
+                        <div class="mb-3"><label class="form-label" for="password_confirm">Confirm password</label><input class="form-control" type="password" id="password_confirm" name="password_confirm" autocomplete="new-password" minlength="8" required></div>
+                        <button class="btn btn-primary w-100 auth-submit" type="submit">Create faculty account <span aria-hidden="true">&rarr;</span></button>
+                    </form>
+                    <p class="auth-signup">Already have an account? <a href="{% url 'faculty_login' %}">Faculty sign in</a></p>
+                </div>
+            </section>
+        </div>
+    </div>
+</div>
+{% endblock %}

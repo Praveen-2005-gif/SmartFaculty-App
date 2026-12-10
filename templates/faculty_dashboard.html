@@ -1,0 +1,108 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="row g-4">
+    <div class="col-md-4">
+        <div class="card p-3">
+            <h5 class="fw-bold">Update Live Cabin Status</h5>
+            {% if faculty %}
+            {% if faculty.photo %}<img src="{{ faculty.photo.url }}" alt="{{ faculty.name }} profile photo" class="rounded-circle mb-2" style="width:88px;height:88px;object-fit:cover">{% endif %}
+            <p class="small mb-2"><strong>Designation:</strong> {{ faculty.designation|default:'Not set yet' }}</p>
+            {% if faculty.college_email %}<p class="small mb-2"><strong>Email:</strong> {{ faculty.college_email }}</p>{% endif %}
+            <p class="text-muted mb-2">{{ faculty.name }} · {{ faculty.branch }} · Cabin {{ faculty.cabin_no }}</p>
+            <form method="POST">
+                {% csrf_token %}
+                <input type="hidden" name="action" value="update_status">
+                <select name="status" class="form-select mb-3">
+                    <option value="Available" {% if faculty.current_status == 'Available' %}selected{% endif %}>Available in Cabin</option>
+                    <option value="In Class" {% if faculty.current_status == 'In Class' %}selected{% endif %}>In Lecture / Lab</option>
+                    <option value="Meeting" {% if faculty.current_status == 'Meeting' %}selected{% endif %}>Department Meeting</option>
+                    <option value="On Leave" {% if faculty.current_status == 'On Leave' %}selected{% endif %}>On Leave</option>
+                </select>
+                <button class="btn btn-success w-100">Update Status</button>
+            </form>
+            {% else %}
+            <p class="text-muted">No faculty record available yet.</p>
+            {% endif %}
+        </div>
+    </div>
+
+    <div class="col-md-8">
+        <div class="card p-3">
+            <div class="d-flex justify-content-between align-items-center gap-2 mb-3">
+                <h5 class="fw-bold mb-0">Appointment notifications</h5>
+                <span class="badge {% if pending_appointment_count %}text-bg-warning{% else %}text-bg-secondary{% endif %}">
+                    {{ pending_appointment_count }} pending
+                </span>
+            </div>
+            <table class="table align-middle">
+                <thead>
+                    <tr><th>Student</th><th>Date & Slot</th><th>Purpose</th><th>Status</th><th>Action</th></tr>
+                </thead>
+                <tbody>
+                {% for a in appointments %}
+                    <tr>
+                        <td>{{ a.student_name }} ({{ a.student_usn }})</td>
+                        <td>{{ a.date }}<br><small>{{ a.time_slot }}</small></td>
+                        <td>{{ a.purpose }}</td>
+                        <td>
+                            <span class="badge {% if a.status == 'Pending' %}text-bg-warning{% elif a.status == 'Approved' %}text-bg-success{% else %}text-bg-secondary{% endif %}">
+                                {{ a.status }}{% if a.status == 'Pending' %} · action needed{% endif %}
+                            </span>
+                        </td>
+                        <td>
+                            {% if a.status == 'Pending' %}
+                            <form method="POST" class="d-flex gap-1">
+                                {% csrf_token %}
+                                <input type="hidden" name="action" value="appointment_action">
+                                <input type="hidden" name="appt_id" value="{{ a.id }}">
+                                <button name="decision" value="Approved" class="btn btn-sm btn-success">Approve</button>
+                                <button name="decision" value="Rejected" class="btn btn-sm btn-danger">Reject</button>
+                            </form>
+                            {% elif a.status == 'Approved' %}
+                            <form method="POST">
+                                {% csrf_token %}
+                                <input type="hidden" name="action" value="appointment_action">
+                                <input type="hidden" name="appt_id" value="{{ a.id }}">
+                                <button name="decision" value="Completed" class="btn btn-sm btn-primary">Mark meeting complete</button>
+                            </form>
+                            {% else %}<span class="text-muted small">No action needed</span>{% endif %}
+                        </td>
+                    </tr>
+                {% empty %}
+                    <tr><td colspan="5" class="text-muted">No active appointment requests.</td></tr>
+                {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+<div class="card p-3 mt-4">
+    <h2 class="h5 fw-bold mb-3">My personal timetable</h2>
+    <div class="table-responsive">
+        <table class="table table-bordered table-sm align-middle mb-0 text-center">
+            <thead>
+                <tr><th class="text-start">Day</th>{% for period in time_periods %}<th>{{ period.0 }}</th>{% endfor %}</tr>
+            </thead>
+            <tbody>
+            {% for row in timetable_rows %}
+                <tr><th class="text-start">{{ row.day }}</th>
+                    {% for cell in row.cells %}
+                    <td class="small" style="min-width:130px">
+                        {% for slot in cell.classes %}
+                        <div class="fw-semibold">{{ slot.subject_code|default:'Class' }}</div>
+                        {% if slot.section %}<div>{{ slot.section }}</div>{% endif %}
+                        {% if slot.room_no %}<div class="text-muted">{{ slot.room_no }}</div>{% endif %}
+                        {% if not forloop.last %}<hr class="my-1">{% endif %}
+                        {% empty %}<span class="text-muted">—</span>
+                        {% endfor %}
+                    </td>
+                    {% endfor %}
+                </tr>
+            {% empty %}
+                <tr><td colspan="9" class="text-muted">No timetable entries have been added yet.</td></tr>
+            {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+{% endblock %}

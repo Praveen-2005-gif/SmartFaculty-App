@@ -1,0 +1,62 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-12">
+        <div class="auth-layout auth-layout-register">
+            <section class="auth-intro">
+                <div class="auth-brand-mark">FS</div>
+                <p class="auth-eyebrow">YOUR CAMPUS, IN SYNC</p>
+                <h1>Start with a better way to connect.</h1>
+                <p class="auth-lead">Create your student account to explore faculty availability and request a meeting.</p>
+                <div class="auth-highlights">
+                    <span><i>01</i> Register with your AUID</span>
+                    <span><i>02</i> Find a suitable time</span>
+                    <span><i>03</i> Track your request</span>
+                </div>
+                <div class="auth-orbit orbit-one"></div>
+                <div class="auth-orbit orbit-two"></div>
+            </section>
+            <section class="auth-form-panel">
+                <div class="auth-form-inner">
+                    <span class="auth-kicker">STUDENT SIGN UP</span>
+                    <h2>Create your account</h2>
+                    <p class="text-muted mb-4">Your AUID will be your username (AIT + year + course/branch + last 3 digits).</p>
+                    <form method="post" enctype="multipart/form-data">
+                        {% csrf_token %}
+                        <div class="row g-3 mb-3">
+                            <div class="col-sm-6">
+                                <label class="form-label" for="first_name">First name</label>
+                                <input class="form-control" id="first_name" name="first_name" autocomplete="given-name" required>
+                            </div>
+                            <div class="col-sm-6">
+                                <label class="form-label" for="last_name">Last name</label>
+                                <input class="form-control" id="last_name" name="last_name" autocomplete="family-name" required>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label" for="usn">Acharya University ID (AUID)</label>
+                            <input class="form-control" id="usn" name="usn" autocomplete="username" placeholder="AIT + year + course/branch + 3 digits" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label" for="university_seat_number">University seat number (USN)</label>
+                            <input class="form-control" id="university_seat_number" name="university_seat_number" placeholder="Enter your USN">
+                        </div>
+                        <div class="mb-3"><label class="form-label" for="email">Email address</label><input class="form-control" type="email" id="email" name="email" autocomplete="email" required></div>
+                        <div class="mb-3"><label class="form-label" for="photo">Profile photo</label><input class="form-control" type="file" id="photo" name="photo" accept="image/*"></div>
+                        <div class="mb-3">
+                            <label class="form-label" for="password">Password</label>
+                            <input class="form-control" type="password" id="password" name="password" autocomplete="new-password" minlength="8" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label" for="password_confirm">Confirm password</label>
+                            <input class="form-control" type="password" id="password_confirm" name="password_confirm" autocomplete="new-password" minlength="8" required>
+                        </div>
+                        <button class="btn btn-primary w-100 auth-submit" type="submit">Create account <span aria-hidden="true">&rarr;</span></button>
+                    </form>
+                    <p class="auth-signup">Already registered? <a href="{% url 'login' %}">Sign in <span aria-hidden="true">&rarr;</span></a></p>
+                </div>
+            </section>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="portal-hero">
+    <div class="portal-hero-copy">
+        <span class="auth-kicker">CAMPUS AVAILABILITY, SIMPLIFIED</span>
+        <h1>Welcome to <span>FacultySync</span></h1>
+        <p>Choose your portal to check availability, manage schedules, or plan a meeting.</p>
+    </div>
+    <div class="portal-grid">
+        <article class="portal-card portal-student">
+            <div class="portal-icon">S</div>
+            <span class="portal-label">STUDENT</span>
+            <h2>Find your time to connect.</h2>
+            <p>View faculty availability, request appointments, and check your meeting requests.</p>
+            <a href="{% url 'student_login' %}" class="btn btn-light">Student sign in <span aria-hidden="true">&rarr;</span></a>
+            <a class="portal-secondary" href="{% url 'register_student' %}">Create a student account</a>
+        </article>
+        <article class="portal-card portal-faculty">
+            <div class="portal-icon">F</div>
+            <span class="portal-label">FACULTY</span>
+            <h2>Your schedule, in sync.</h2>
+            <p>Update your availability, view your timetable, and respond to appointment requests.</p>
+            <a href="{% url 'faculty_login' %}" class="btn btn-light">Faculty sign in <span aria-hidden="true">&rarr;</span></a>
+            <a class="portal-secondary" href="{% url 'register_faculty' %}">Register with an admin code</a>
+        </article>
+        <article class="portal-card portal-admin">
+            <div class="portal-icon">A</div>
+            <span class="portal-label">ADMINISTRATION</span>
+            <h2>Manage the whole system.</h2>
+            <p>Add faculty, maintain branches and timetables, and oversee appointments.</p>
+            <a href="{% url 'admin_portal_login' %}" class="btn btn-light">Admin portal <span aria-hidden="true">&rarr;</span></a>
+            <a class="portal-secondary" href="/admin/">Open system management</a>
+        </article>
+    </div>
+</section>
+{% endblock %}
