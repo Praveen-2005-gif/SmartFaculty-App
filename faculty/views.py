@@ -2,6 +2,7 @@ from django.contrib import messages
 from django.contrib.auth import authenticate, login, logout
 from django.contrib.auth.decorators import login_required, user_passes_test
 from django.contrib.auth.models import User
+from django.core.mail import send_mail
 from django.db import IntegrityError, transaction
 from django.shortcuts import get_object_or_404, redirect, render
 from django.http import HttpResponseRedirect
@@ -9,9 +10,10 @@ from django.views.decorators.http import require_POST
 from django.views.decorators.csrf import ensure_csrf_cookie
 from django.middleware.csrf import rotate_token
 from django.views.decorators.cache import never_cache
+from django.utils import timezone
 
 from prediction.predict import get_ml_dashboard_data
-from timetable.models import TIME_SLOTS, TimetableSlot
+from timetable.models import DAYS_OF_WEEK, TIME_SLOTS, TimetableSlot
 
 from .models import Appointment, Branch, Faculty, StudentProfile
 
@@ -38,6 +40,45 @@ def _dashboard_for_user(user):
     if StudentProfile.objects.filter(user=user).exists():
         return 'student_dashboard'
     return 'login'
+
+
+def _set_live_faculty_status(faculties, now=None):
+    """Add a timetable-based display status while honoring manual overrides."""
+    faculties = list(faculties)
+    now = now or timezone.localtime()
+    faculty_ids = [faculty.id for faculty in faculties]
+    scheduled_slots = TimetableSlot.objects.filter(
+        faculty_id__in=faculty_ids,
+        day_of_week=now.weekday(),
+        is_busy=True,
+    ).values_list('faculty_id', 'time_slot')
+
+    active_faculty_ids = set()
+    slot_order = {value: index for index, (value, _label) in enumerate(TIME_SLOTS)}
+    current_time = now.time()
+    for faculty_id, slot in scheduled_slots:
+        index = slot_order.get(slot)
+        if index is None:
+            continue
+        start_text, end_text = slot.split(' - ', 1)
+        start_hour, start_minute = map(int, start_text.split(':'))
+        end_hour, end_minute = map(int, end_text.split(':'))
+        if index >= 4:  # Periods 5–8 are afternoon times in TIME_SLOTS.
+            start_hour += 12
+            end_hour += 12
+        start = current_time.replace(hour=start_hour, minute=start_minute, second=0, microsecond=0)
+        end = current_time.replace(hour=end_hour, minute=end_minute, second=0, microsecond=0)
+        if start <= current_time < end:
+            active_faculty_ids.add(faculty_id)
+
+    for faculty in faculties:
+        if faculty.current_status in {'On Leave', 'Meeting'}:
+            faculty.display_status = faculty.current_status
+        elif faculty.id in active_faculty_ids:
+            faculty.display_status = 'In Class'
+        else:
+            faculty.display_status = 'Available'
+    return faculties
 
 
 @never_cache
@@ -221,12 +262,13 @@ def admin_dashboard(request):
             messages.success(request, f'{branch_name} branch added.')
         return redirect('admin_dashboard')
 
-    faculties = Faculty.objects.all()
+    faculty_records = Faculty.objects.all()
+    faculties = _set_live_faculty_status(faculty_records)
     appointments = Appointment.objects.select_related('faculty').order_by('-id')
     context = {
-        'total_faculty': faculties.count(),
-        'available_count': faculties.filter(current_status='Available').count(),
-        'in_class_count': faculties.filter(current_status='In Class').count(),
+        'total_faculty': len(faculties),
+        'available_count': sum(f.display_status == 'Available' for f in faculties),
+        'in_class_count': sum(f.display_status == 'In Class' for f in faculties),
         'pending_appointments': appointments.filter(status='Pending').count(),
         'faculties': faculties,
         'branches': Branch.objects.order_by('name'),
@@ -267,9 +309,70 @@ def faculty_dashboard(request):
                         messages.success(request, 'Meeting marked complete and removed from both dashboards.')
                     else:
                         messages.success(request, f'Appointment marked {appointment.status}.')
+        elif action in {'save_timetable_slot', 'delete_timetable_slot'}:
+            slot_id = request.POST.get('slot_id')
+            slot = None
+            if slot_id:
+                slot = get_object_or_404(TimetableSlot, id=slot_id, faculty=faculty)
+
+            if action == 'delete_timetable_slot':
+                if slot is None:
+                    messages.error(request, 'Choose a timetable entry to remove.')
+                else:
+                    slot.delete()
+                    messages.success(request, 'Timetable entry removed.')
+                return redirect('faculty_dashboard')
+
+            day = request.POST.get('day_of_week')
+            time_slot = request.POST.get('time_slot')
+            subject_code = (request.POST.get('subject_code') or '').strip()
+            section = (request.POST.get('section') or '').strip()
+            room_no = (request.POST.get('room_no') or '').strip()
+            valid_days = {str(value) for value, _label in TimetableSlot._meta.get_field('day_of_week').choices}
+            valid_times = {value for value, _label in TIME_SLOTS}
+            if day not in valid_days or time_slot not in valid_times:
+                messages.error(request, 'Choose a valid day and time period.')
+            elif TimetableSlot.objects.filter(
+                faculty=faculty, day_of_week=day, time_slot=time_slot,
+            ).exclude(pk=slot.pk if slot else None).exists():
+                messages.error(request, 'You already have a timetable entry for that day and period.')
+            else:
+                if slot is None:
+                    slot = TimetableSlot(faculty=faculty)
+                slot.day_of_week = int(day)
+                slot.time_slot = time_slot
+                slot.subject_code = subject_code
+                slot.section = section
+                slot.room_no = room_no
+                slot.is_busy = True
+                slot.save()
+                recipient = faculty.college_email or request.user.email
+                if recipient:
+                    try:
+                        send_mail(
+                            subject='Your faculty timetable was updated',
+                            message=(
+                                f"Hello {faculty.name},\n\nYour timetable entry was "
+                                f"{'updated' if slot_id else 'added'}:\n"
+                                f"{slot.get_day_of_week_display()}, {slot.time_slot}\n"
+                                f"Subject: {slot.subject_code or 'Class'}\n"
+                                f"Section: {slot.section or 'Not specified'}\n"
+                                f"Room: {slot.room_no or 'Not specified'}\n\n"
+                                'Sign in to FacultySync AI to view your timetable.'
+                            ),
+                            from_email=None,
+                            recipient_list=[recipient],
+                            fail_silently=False,
+                        )
+                        messages.success(request, f'Timetable saved. A notification was sent to {recipient}.')
+                    except Exception:
+                        messages.warning(request, 'Timetable saved, but the email notification could not be sent.')
+                else:
+                    messages.warning(request, 'Timetable saved, but no faculty email address is on file.')
         return redirect('faculty_dashboard')
 
     period_order = {slot[0]: index for index, slot in enumerate(TIME_SLOTS)}
+    faculty = _set_live_faculty_status([faculty])[0]
     slots = list(TimetableSlot.objects.filter(faculty=faculty))
     slots.sort(key=lambda slot: (slot.day_of_week, period_order.get(slot.time_slot, len(period_order))))
     day_names = ('Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday')
@@ -289,6 +392,7 @@ def faculty_dashboard(request):
         'slots': slots,
         'timetable_rows': timetable_rows,
         'time_periods': TIME_SLOTS,
+        'days_of_week': DAYS_OF_WEEK,
         'appointments': appointments,
         'pending_appointment_count': appointments.filter(status='Pending').count(),
     })
@@ -324,7 +428,7 @@ def student_dashboard(request):
         messages.error(request, 'Student dashboard is available only to student accounts.')
         return redirect(_dashboard_for_user(request.user))
 
-    faculties = Faculty.objects.all()
+    faculties = _set_live_faculty_status(Faculty.objects.all())
 
     if request.method == 'POST':
         faculty_id = request.POST.get('faculty_id')
@@ -353,9 +457,9 @@ def student_dashboard(request):
 
     raw_faculty_id = request.GET.get('faculty_id')
     try:
-        selected_faculty_id = int(raw_faculty_id) if raw_faculty_id else (faculties.first().id if faculties.exists() else None)
+        selected_faculty_id = int(raw_faculty_id) if raw_faculty_id else (faculties[0].id if faculties else None)
     except (TypeError, ValueError):
-        selected_faculty_id = faculties.first().id if faculties.exists() else None
+        selected_faculty_id = faculties[0].id if faculties else None
 
     raw_day = request.GET.get('day')
     try:

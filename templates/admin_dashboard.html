@@ -38,7 +38,7 @@
         <thead><tr><th>Faculty ID</th><th>Name</th><th>Designation</th><th>Branch</th><th>Department</th><th>Room / cabin</th><th>Status</th><th>Account</th></tr></thead>
         <tbody>
         {% for f in faculties %}
-            <tr><td>{{ f.faculty_id }}</td><td>{{ f.name }}</td><td>{{ f.designation|default:'—' }}</td><td>{{ f.branch }}</td><td>{{ f.department }}</td><td>{{ f.cabin_no }}</td><td>{{ f.current_status }}</td><td>{% if f.user %}Active{% else %}<span title="Faculty login not yet created">No login</span>{% endif %}</td></tr>
+            <tr><td>{{ f.faculty_id }}</td><td>{{ f.name }}</td><td>{{ f.designation|default:'—' }}</td><td>{{ f.branch }}</td><td>{{ f.department }}</td><td>{{ f.cabin_no }}</td><td>{{ f.display_status }}</td><td>{% if f.user %}Active{% else %}<span title="Faculty login not yet created">No login</span>{% endif %}</td></tr>
         {% empty %}<tr><td colspan="9" class="text-muted">No faculty added yet. Use Add faculty to create the first profile.</td></tr>{% endfor %}
         </tbody>
     </table></div>
@@ -61,3 +61,7 @@
     </div></div>
 </div>
 {% endblock %}
+
+{% block scripts %}<script>
+    window.setTimeout(() => window.location.reload(), 60000);
+</script>{% endblock %}

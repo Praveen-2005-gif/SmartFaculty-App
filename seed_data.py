@@ -111,7 +111,7 @@ for day, slot, subject, room in harsh_slots:
         defaults={'subject_code': subject, 'room_no': room, 'is_busy': True},
     )
 
-# Mr. Jivin Deglus's timetable from the supplied faculty schedule.
+# Mr. Jovin Deglus's timetable from the supplied faculty schedule.
 jovin_branch, _ = Branch.objects.get_or_create(name='AI & ML')
 jovin, _ = Faculty.objects.update_or_create(
     faculty_id='AI00425',

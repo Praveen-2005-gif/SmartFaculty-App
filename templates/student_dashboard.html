@@ -21,8 +21,8 @@
                         <td>{{ f.branch }}</td>
                         <td>{{ f.cabin_no }}</td>
                         <td>
-                            <span class="badge {% if f.current_status == 'Available' %}badge-available{% else %}badge-busy{% endif %}">
-                                {{ f.current_status }}
+                            <span class="badge {% if f.display_status == 'Available' %}badge-available{% else %}badge-busy{% endif %}">
+                                {{ f.display_status }}
                             </span>
                         </td>
                     </tr>
@@ -144,6 +144,8 @@
 <script>
     const slotLabels = [{% for s in ml_data.slot_predictions %}"{{ s.slot }}"{% if not forloop.last %}, {% endif %}{% endfor %}];
     const slotProbs = [{% for s in ml_data.slot_predictions %}{{ s.probability }}{% if not forloop.last %}, {% endif %}{% endfor %}];
-    initDashboardCharts(slotLabels, slotProbs);
+    window.addEventListener('DOMContentLoaded', () => initDashboardCharts(slotLabels, slotProbs));
+    // Refresh timetable-derived live statuses once a minute.
+    window.setTimeout(() => window.location.reload(), 60000);
 </script>
 {% endblock %}
