@@ -51,12 +51,12 @@
                             </span>
                         </td>
                         <td>
-                            {% if a.status == 'Pending' %}
+                            {% if a.status == 'Pending' or a.status == 'Rejected' %}
                             <form method="POST" class="d-flex gap-1">
                                 {% csrf_token %}
                                 <input type="hidden" name="action" value="appointment_action">
                                 <input type="hidden" name="appt_id" value="{{ a.id }}">
-                                <button name="decision" value="Approved" class="btn btn-sm btn-success">Approve</button>
+                                <button name="decision" value="Approved" class="btn btn-sm btn-success">{% if a.status == 'Rejected' %}Approve again{% else %}Approve{% endif %}</button>
                                 <button name="decision" value="Rejected" class="btn btn-sm btn-danger">Reject</button>
                             </form>
                             {% elif a.status == 'Approved' %}

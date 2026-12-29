@@ -11,11 +11,14 @@ from django.views.decorators.csrf import ensure_csrf_cookie
 from django.middleware.csrf import rotate_token
 from django.views.decorators.cache import never_cache
 from django.utils import timezone
+import logging
 
 from prediction.predict import get_ml_dashboard_data
 from timetable.models import DAYS_OF_WEEK, TIME_SLOTS, TimetableSlot
 
 from .models import Appointment, Branch, Faculty, StudentProfile
+
+logger = logging.getLogger(__name__)
 
 
 def csrf_failure(request, reason=''):
@@ -88,7 +91,7 @@ def portal_home(request):
     # a saved login session from a previous run.
     if request.user.is_authenticated:
         logout(request)
-    return render(request, 'login.html', {'portal_role': 'any'})
+    return render(request, 'portal_home.html')
 
 
 def _has_role(user, role):
@@ -164,32 +167,46 @@ def register_student(request):
             messages.error(request, 'Please complete every field.')
         elif len(password) < 8:
             messages.error(request, 'Use a password with at least 8 characters.')
-        elif not usn.startswith('AIT') or len(usn) < 7 or not usn[-3:].isdigit():
-            messages.error(request, 'Enter a valid AUID: AIT, followed by year, course/branch, and 3 digits.')
+        elif not usn.startswith(('1AY', 'AIT')) or len(usn) < 7 or not usn[-3:].isdigit():
+            messages.error(request, 'Enter a valid AUID beginning with 1AY or AIT and ending with 3 digits.')
         elif password != password_confirm:
             messages.error(request, 'The passwords do not match.')
-        elif User.objects.filter(username__iexact=usn).exists() or StudentProfile.objects.filter(usn__iexact=usn).exists():
-            messages.error(request, 'An account with this USN already exists.')
         else:
-            try:
-                with transaction.atomic():
-                    user = User.objects.create_user(
-                        username=usn,
-                        password=password,
-                        first_name=first_name,
-                        last_name=last_name,
-                    )
-                    StudentProfile.objects.create(
-                        user=user,
-                        usn=usn,
-                        university_seat_number=university_seat_number,
-                        email=email,
-                        photo=photo,
-                    )
-                messages.success(request, 'Your student account has been created. Please sign in.')
-                return redirect('student_login')
-            except IntegrityError:
-                messages.error(request, 'An account with this USN already exists.')
+            username_exists = User.objects.filter(username__iexact=usn).exists()
+            profile_exists = StudentProfile.objects.filter(usn__iexact=usn).exists()
+            if username_exists or profile_exists:
+                logger.warning(
+                    'Student registration duplicate: username_exists=%s profile_exists=%s',
+                    username_exists,
+                    profile_exists,
+                )
+                messages.error(request, f'An account with AUID {usn} already exists.')
+            else:
+                try:
+                    with transaction.atomic():
+                        user = User.objects.create_user(
+                            username=usn,
+                            password=password,
+                            first_name=first_name,
+                            last_name=last_name,
+                        )
+                        StudentProfile.objects.create(
+                            user=user,
+                            usn=usn,
+                            university_seat_number=university_seat_number,
+                            email=email,
+                            photo=photo,
+                        )
+                    messages.success(request, 'Your student account has been created. Please sign in.')
+                    return redirect('student_login')
+                except IntegrityError:
+                    logger.exception('Student registration failed because of a database constraint.')
+                    username_exists = User.objects.filter(username__iexact=usn).exists()
+                    profile_exists = StudentProfile.objects.filter(usn__iexact=usn).exists()
+                    if username_exists or profile_exists:
+                        messages.error(request, f'An account with AUID {usn} already exists.')
+                    else:
+                        messages.error(request, 'Registration could not be completed because of a database constraint. Please try again or contact the administrator.')
 
     return render(request, 'register.html')
 
@@ -302,11 +319,16 @@ def faculty_dashboard(request):
                 appointment = get_object_or_404(Appointment, id=appt_id, faculty=faculty)
                 if decision == 'Completed' and appointment.status != 'Approved':
                     messages.error(request, 'Only approved appointments can be marked complete.')
+                elif decision in {'Approved', 'Rejected'} and appointment.status not in {'Pending', 'Rejected'}:
+                    messages.error(request, 'Only pending or rejected requests can be reviewed.')
                 else:
+                    previous_status = appointment.status
                     appointment.status = decision
                     appointment.save(update_fields=['status'])
                     if decision == 'Completed':
                         messages.success(request, 'Meeting marked complete and removed from both dashboards.')
+                    elif decision == 'Approved' and previous_status == 'Rejected':
+                        messages.success(request, 'Rejected appointment approved again.')
                     else:
                         messages.success(request, f'Appointment marked {appointment.status}.')
         elif action in {'save_timetable_slot', 'delete_timetable_slot'}:
@@ -457,9 +479,9 @@ def student_dashboard(request):
 
     raw_faculty_id = request.GET.get('faculty_id')
     try:
-        selected_faculty_id = int(raw_faculty_id) if raw_faculty_id else (faculties[0].id if faculties else None)
+        selected_faculty_id = int(raw_faculty_id) if raw_faculty_id else None
     except (TypeError, ValueError):
-        selected_faculty_id = faculties[0].id if faculties else None
+        selected_faculty_id = None
 
     raw_day = request.GET.get('day')
     try:

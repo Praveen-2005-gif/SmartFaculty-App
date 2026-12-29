@@ -1,5 +1,6 @@
 from django.contrib import admin
 from django.contrib import messages
+from django import forms
 from .accounts import ensure_faculty_account
 from .models import Appointment, Branch, Faculty, StudentProfile
 
@@ -9,10 +10,25 @@ class BranchAdmin(admin.ModelAdmin):
     search_fields = ('name',)
 
 
+class StudentProfileAdminForm(forms.ModelForm):
+    class Meta:
+        model = StudentProfile
+        fields = '__all__'
+        labels = {
+            'usn': 'AUID',
+            'university_seat_number': 'University seat number (USN)',
+        }
+
+
 @admin.register(StudentProfile)
 class StudentProfileAdmin(admin.ModelAdmin):
-    list_display = ('usn', 'user')
+    form = StudentProfileAdminForm
+    list_display = ('auid', 'user')
     search_fields = ('usn', 'user__first_name', 'user__last_name', 'user__username')
+
+    @admin.display(description='AUID')
+    def auid(self, obj):
+        return obj.usn
 
 
 @admin.register(Faculty)

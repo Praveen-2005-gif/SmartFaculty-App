@@ -295,6 +295,7 @@ body {
 }
 
 .portal-hero-copy { max-width: 670px; margin: 0 auto 2.5rem; text-align: center; }
+.portal-brand-mark { display: grid; width: 58px; height: 58px; margin: 0 auto 1.25rem; place-items: center; border: 1px solid rgba(71, 107, 219, .2); border-radius: 19px; background: linear-gradient(145deg, #476bdb, #20aa9d); color: white; font-size: 1.15rem; font-weight: 850; letter-spacing: -.06em; box-shadow: 0 10px 24px rgba(71, 107, 219, .24); }
 .portal-hero-copy h1 { color: #17223c; font-size: clamp(2.25rem, 5vw, 3.6rem); font-weight: 800; letter-spacing: -0.055em; }
 .portal-hero-copy h1 span { color: #476bdb; }
 .portal-hero-copy p { color: #68758d; font-size: 1.05rem; }
