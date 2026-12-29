@@ -12,7 +12,7 @@
    - `CSRF_TRUSTED_ORIGINS`: `https://your-service-name.onrender.com`.
    - `MEDIA_ROOT`: `/var/data/media`.
 5. Attach a persistent disk mounted at `/var/data` so faculty and student profile photos survive deploys. The disk is persistent storage and may have a separate charge.
-6. Deploy. Django migrations and static file collection run in the build command. Create an admin account using Render's Shell with `python manage.py createsuperuser`.
+6. Deploy. Django migrations, static file collection, admin bootstrap, and the public faculty/timetable catalog import run in the build command. The catalog import does not import student accounts or private faculty contact details.
 
 The local MySQL settings remain the fallback when `DATABASE_URL` is absent. For production, use the managed PostgreSQL URL and do not run `seed_data.py`: it is intended for local demo data and can create development accounts. Migrate or import only the real college data you want on the live site.
 
