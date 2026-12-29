@@ -491,7 +491,11 @@ def student_dashboard(request):
     except (TypeError, ValueError):
         selected_day = 0
 
-    ml_data = get_ml_dashboard_data(selected_faculty_id, selected_day)
+    try:
+        ml_data = get_ml_dashboard_data(selected_faculty_id, selected_day)
+    except Exception:
+        logger.exception('ML availability prediction failed for faculty id %s.', selected_faculty_id)
+        ml_data = get_ml_dashboard_data(None, selected_day)
 
     return render(request, 'student_dashboard.html', {
         'faculties': faculties,
