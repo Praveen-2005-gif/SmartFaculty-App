@@ -1,0 +1,2375 @@
+{
+  "branches": [
+    {
+      "name": "AI & ML"
+    },
+    {
+      "name": "CSE (Data Science)"
+    },
+    {
+      "name": "CSE / AIML"
+    }
+  ],
+  "faculty": [
+    {
+      "faculty_id": "AI00355",
+      "name": "Dr. Vijay Shekar S S",
+      "designation": "Professor and HOD",
+      "branch": "AI & ML",
+      "department": "AI & ML",
+      "cabin_no": "",
+      "current_status": "Available"
+    },
+    {
+      "faculty_id": "AI00378",
+      "name": "Dr. Kavitha Nair R",
+      "designation": "Associate Professor",
+      "branch": "AI & ML",
+      "department": "AI & ML, CSE (Data Science)",
+      "cabin_no": "",
+      "current_status": "Available"
+    },
+    {
+      "faculty_id": "AI00425",
+      "name": "Mr. Jovin Deglus",
+      "designation": "Assistant Professor",
+      "branch": "AI & ML",
+      "department": "AI & ML, CSE (Data Science)",
+      "cabin_no": "",
+      "current_status": "Available"
+    },
+    {
+      "faculty_id": "AI00592",
+      "name": "Mr. Yogesh Dixit",
+      "designation": "Assistant Professor",
+      "branch": "CSE (Data Science)",
+      "department": "CSE (Data Science)",
+      "cabin_no": "",
+      "current_status": "Available"
+    },
+    {
+      "faculty_id": "AI00604",
+      "name": "Dr. Syed Musab Illahi",
+      "designation": "Assistant Professor",
+      "branch": "AI & ML",
+      "department": "AI & ML, CSE (Data Science)",
+      "cabin_no": "",
+      "current_status": "Available"
+    },
+    {
+      "faculty_id": "AI00788",
+      "name": "Dr. Vinod Krishna M Savadi",
+      "designation": "Assistant Professor",
+      "branch": "CSE (Data Science)",
+      "department": "CSE (Data Science)",
+      "cabin_no": "",
+      "current_status": "Available"
+    },
+    {
+      "faculty_id": "AI00822",
+      "name": "Ms. Surbhi",
+      "designation": "Assistant Professor",
+      "branch": "AI & ML",
+      "department": "AI & ML, CSE (Data Science)",
+      "cabin_no": "",
+      "current_status": "Available"
+    },
+    {
+      "faculty_id": "AI00825",
+      "name": "Dr. Mohammad Tahir Miraj",
+      "designation": "Assistant Professor",
+      "branch": "AI & ML",
+      "department": "AI & ML, CSE (Data Science)",
+      "cabin_no": "",
+      "current_status": "Available"
+    },
+    {
+      "faculty_id": "AI01093",
+      "name": "Praveen Arokia Raj",
+      "designation": "Assistant Professor",
+      "branch": "CSE (Data Science)",
+      "department": "CSE (Data Science)",
+      "cabin_no": "",
+      "current_status": "Available"
+    },
+    {
+      "faculty_id": "AI01146",
+      "name": "Ms. Vinutha",
+      "designation": "Assistant Professor",
+      "branch": "AI & ML",
+      "department": "AI & ML, CSE (Data Science)",
+      "cabin_no": "",
+      "current_status": "On Leave"
+    },
+    {
+      "faculty_id": "AI01204",
+      "name": "Mr. Abhijith S",
+      "designation": "Assistant Professor",
+      "branch": "AI & ML",
+      "department": "AI & ML",
+      "cabin_no": "",
+      "current_status": "Available"
+    },
+    {
+      "faculty_id": "AI01336",
+      "name": "Dr. Melvin Varghese",
+      "designation": "Assistant Professor",
+      "branch": "AI & ML",
+      "department": "AI & ML",
+      "cabin_no": "",
+      "current_status": "Available"
+    },
+    {
+      "faculty_id": "AI01370",
+      "name": "Dr. Mohammed Najbul Hoque",
+      "designation": "Assistant Professor",
+      "branch": "CSE (Data Science)",
+      "department": "CSE (Data Science)",
+      "cabin_no": "",
+      "current_status": "Available"
+    },
+    {
+      "faculty_id": "AI01515",
+      "name": "Mr. Ranjan Kumar",
+      "designation": "Assistant Professor",
+      "branch": "AI & ML",
+      "department": "AI & ML, CSE (Data Science)",
+      "cabin_no": "",
+      "current_status": "Available"
+    },
+    {
+      "faculty_id": "AI01531",
+      "name": "Ms. Nandita T",
+      "designation": "Teaching Assistant",
+      "branch": "AI & ML",
+      "department": "AI & ML, CSE (Data Science)",
+      "cabin_no": "",
+      "current_status": "Available"
+    },
+    {
+      "faculty_id": "AI01564",
+      "name": "Dr. Harsh Vardhan Harsh",
+      "designation": "Assistant Professor",
+      "branch": "AI & ML",
+      "department": "AI & ML",
+      "cabin_no": "",
+      "current_status": "Available"
+    },
+    {
+      "faculty_id": "AI01587",
+      "name": "Dr. Gowrishankar S",
+      "designation": "Associate Professor",
+      "branch": "AI & ML",
+      "department": "AI & ML, Biotechnology",
+      "cabin_no": "",
+      "current_status": "Available"
+    },
+    {
+      "faculty_id": "AI01597",
+      "name": "Ms. Bhumika Rai",
+      "designation": "Assistant Professor",
+      "branch": "AI & ML",
+      "department": "AI & ML, CSE (Data Science)",
+      "cabin_no": "",
+      "current_status": "Available"
+    }
+  ],
+  "timetable": [
+    {
+      "faculty_id": "AI00355",
+      "day_of_week": 0,
+      "time_slot": "11:45 - 12:40",
+      "subject_code": "Deep Learning RL 7A",
+      "section": "7A",
+      "room_no": "AI09 1F25-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00355",
+      "day_of_week": 1,
+      "time_slot": "01:40 - 02:35",
+      "subject_code": "Deep Learning RL 7B",
+      "section": "7B",
+      "room_no": "AI09 1F26-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00355",
+      "day_of_week": 2,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "Deep Learning RL 7B",
+      "section": "7B",
+      "room_no": "AI09 1F26-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00355",
+      "day_of_week": 3,
+      "time_slot": "01:40 - 02:35",
+      "subject_code": "Deep Learning RL 7A",
+      "section": "7A",
+      "room_no": "AI09 1F25-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00355",
+      "day_of_week": 3,
+      "time_slot": "10:50 - 11:45",
+      "subject_code": "Deep Learning RL 7B",
+      "section": "7B",
+      "room_no": "AI09 1F26-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00355",
+      "day_of_week": 4,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "Deep Learning RL 7A",
+      "section": "7A",
+      "room_no": "AI09 1F25-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00378",
+      "day_of_week": 0,
+      "time_slot": "01:40 - 02:35",
+      "subject_code": "EDA Lab 3B",
+      "section": "3B",
+      "room_no": "AI09 3F03-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00378",
+      "day_of_week": 0,
+      "time_slot": "02:35 - 03:30",
+      "subject_code": "EDA Lab 3B",
+      "section": "3B",
+      "room_no": "AI09 3F03-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00378",
+      "day_of_week": 0,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "SML Lab B1 7A",
+      "section": "7A",
+      "room_no": "AI09 2F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00378",
+      "day_of_week": 0,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "SML Lab B1 7A",
+      "section": "7A",
+      "room_no": "AI09 2F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00378",
+      "day_of_week": 0,
+      "time_slot": "11:45 - 12:40",
+      "subject_code": "Stat ML Data Science",
+      "section": "",
+      "room_no": "AI09 2F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00378",
+      "day_of_week": 1,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "DLRL Lab B1 7A",
+      "section": "7A",
+      "room_no": "AI09 1F25-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00378",
+      "day_of_week": 1,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "DLRL Lab B1 7A",
+      "section": "7A",
+      "room_no": "AI09 1F25-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00378",
+      "day_of_week": 1,
+      "time_slot": "11:45 - 12:40",
+      "subject_code": "Stat ML Data Science",
+      "section": "",
+      "room_no": "AI09 2F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00378",
+      "day_of_week": 2,
+      "time_slot": "01:40 - 02:35",
+      "subject_code": "Major Project-II 7A",
+      "section": "7A",
+      "room_no": "AI09 2F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00378",
+      "day_of_week": 2,
+      "time_slot": "02:35 - 03:30",
+      "subject_code": "Major Project-II 7A",
+      "section": "7A",
+      "room_no": "AI09 2F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00378",
+      "day_of_week": 2,
+      "time_slot": "03:30 - 04:25",
+      "subject_code": "Community Project 3A",
+      "section": "3A",
+      "room_no": "AI09 3F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00378",
+      "day_of_week": 2,
+      "time_slot": "04:25 - 05:20",
+      "subject_code": "Mini Project 5A",
+      "section": "5A",
+      "room_no": "AI09 2F14-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00378",
+      "day_of_week": 2,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "SML Lab B2 7A",
+      "section": "7A",
+      "room_no": "AI09 2F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00378",
+      "day_of_week": 2,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "SML Lab B2 7A",
+      "section": "7A",
+      "room_no": "AI09 2F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00378",
+      "day_of_week": 3,
+      "time_slot": "01:40 - 02:35",
+      "subject_code": "EDA Lab 3A",
+      "section": "3A",
+      "room_no": "AI09 3F01-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00378",
+      "day_of_week": 3,
+      "time_slot": "02:35 - 03:30",
+      "subject_code": "EDA Lab 3A",
+      "section": "3A",
+      "room_no": "AI09 3F01-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00378",
+      "day_of_week": 3,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "DLRL Lab B2 7A",
+      "section": "7A",
+      "room_no": "AI09 1F25-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00378",
+      "day_of_week": 3,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "DLRL Lab B2 7A",
+      "section": "7A",
+      "room_no": "AI09 1F25-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00378",
+      "day_of_week": 4,
+      "time_slot": "11:45 - 12:40",
+      "subject_code": "Stat ML Data Science",
+      "section": "",
+      "room_no": "AI09 2F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00425",
+      "day_of_week": 0,
+      "time_slot": "01:40 - 02:35",
+      "subject_code": "Crypto & Network Sec",
+      "section": "",
+      "room_no": "AI09 2F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00425",
+      "day_of_week": 0,
+      "time_slot": "02:35 - 03:30",
+      "subject_code": "Crypto & Network Sec",
+      "section": "",
+      "room_no": "AI09 2F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00425",
+      "day_of_week": 0,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "Data Sec Privacy 7B",
+      "section": "7B",
+      "room_no": "AI09 1F26-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00425",
+      "day_of_week": 0,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "Data Sec Privacy 7A",
+      "section": "7A",
+      "room_no": "AI09 1F25-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00425",
+      "day_of_week": 1,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "Crypto & Network Sec",
+      "section": "",
+      "room_no": "AI09 2F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00425",
+      "day_of_week": 1,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "Crypto & Network Sec",
+      "section": "",
+      "room_no": "AI09 2F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00425",
+      "day_of_week": 1,
+      "time_slot": "10:50 - 11:45",
+      "subject_code": "Data Sec Privacy 7B",
+      "section": "7B",
+      "room_no": "AI09 1F26-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00425",
+      "day_of_week": 1,
+      "time_slot": "11:45 - 12:40",
+      "subject_code": "Data Sec Privacy 7A",
+      "section": "7A",
+      "room_no": "AI09 1F25-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00425",
+      "day_of_week": 2,
+      "time_slot": "01:40 - 02:35",
+      "subject_code": "Major Project-II 7A",
+      "section": "7A",
+      "room_no": "AI09 1F26-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00425",
+      "day_of_week": 2,
+      "time_slot": "02:35 - 03:30",
+      "subject_code": "Major Project-II 7A",
+      "section": "7A",
+      "room_no": "AI09 1F26-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00425",
+      "day_of_week": 2,
+      "time_slot": "03:30 - 04:25",
+      "subject_code": "Community Project 3A",
+      "section": "3A",
+      "room_no": "AI09 3F01-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00425",
+      "day_of_week": 2,
+      "time_slot": "04:25 - 05:20",
+      "subject_code": "Mini Project 5A",
+      "section": "5A",
+      "room_no": "AI09 2F12-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00425",
+      "day_of_week": 2,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "Data Sec Privacy 7B",
+      "section": "7B",
+      "room_no": "AI09 1F26-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00425",
+      "day_of_week": 2,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "Data Sec Privacy 7A",
+      "section": "7A",
+      "room_no": "AI09 1F25-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00425",
+      "day_of_week": 3,
+      "time_slot": "01:40 - 02:35",
+      "subject_code": "Data Sec Privacy 7B",
+      "section": "7B",
+      "room_no": "AI09 1F26-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00425",
+      "day_of_week": 3,
+      "time_slot": "02:35 - 03:30",
+      "subject_code": "Data Sec Privacy 7A",
+      "section": "7A",
+      "room_no": "AI09 1F25-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00425",
+      "day_of_week": 3,
+      "time_slot": "03:30 - 04:25",
+      "subject_code": "Community Project 3B",
+      "section": "3B",
+      "room_no": "AI09 3F03-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00425",
+      "day_of_week": 3,
+      "time_slot": "04:25 - 05:20",
+      "subject_code": "Mini Project 5B",
+      "section": "5B",
+      "room_no": "AI09 2F13-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00425",
+      "day_of_week": 3,
+      "time_slot": "10:50 - 11:45",
+      "subject_code": "Crypto & Network Sec",
+      "section": "",
+      "room_no": "AI09 2F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00425",
+      "day_of_week": 3,
+      "time_slot": "11:45 - 12:40",
+      "subject_code": "Crypto & Network Sec",
+      "section": "",
+      "room_no": "AI09 2F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00425",
+      "day_of_week": 4,
+      "time_slot": "01:40 - 02:35",
+      "subject_code": "Data Viz Lab 5B",
+      "section": "5B",
+      "room_no": "AI09 2F12-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00425",
+      "day_of_week": 4,
+      "time_slot": "02:35 - 03:30",
+      "subject_code": "Data Viz Lab 5B",
+      "section": "5B",
+      "room_no": "AI09 2F12-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00425",
+      "day_of_week": 4,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "Data Viz Lab 5A",
+      "section": "5A",
+      "room_no": "AI09 2F12-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00425",
+      "day_of_week": 4,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "Data Viz Lab 5A",
+      "section": "5A",
+      "room_no": "AI09 2F12-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00592",
+      "day_of_week": 1,
+      "time_slot": "01:40 - 02:35",
+      "subject_code": "Business Analytics",
+      "section": "7A",
+      "room_no": "AI09 2F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00592",
+      "day_of_week": 2,
+      "time_slot": "11:45 - 12:40",
+      "subject_code": "Business Analytics",
+      "section": "7A",
+      "room_no": "AI09 2F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00592",
+      "day_of_week": 4,
+      "time_slot": "10:50 - 11:45",
+      "subject_code": "Business Analytics",
+      "section": "7A",
+      "room_no": "AI09 2F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00604",
+      "day_of_week": 0,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "Machine Learning-II",
+      "section": "",
+      "room_no": "AI09 1F25-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00604",
+      "day_of_week": 1,
+      "time_slot": "01:40 - 02:35",
+      "subject_code": "CV Elective 5A",
+      "section": "5A",
+      "room_no": "AI09 2F12-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00604",
+      "day_of_week": 1,
+      "time_slot": "02:35 - 03:30",
+      "subject_code": "CV Elective 5B",
+      "section": "5B",
+      "room_no": "AI09 2F13-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00604",
+      "day_of_week": 1,
+      "time_slot": "03:30 - 04:25",
+      "subject_code": "Data Viz Lab 5A",
+      "section": "5A",
+      "room_no": "AI09 2F14-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00604",
+      "day_of_week": 1,
+      "time_slot": "04:25 - 05:20",
+      "subject_code": "Data Viz Lab 5A",
+      "section": "5A",
+      "room_no": "AI09 2F14-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00604",
+      "day_of_week": 1,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "ML-II Lab B2 7A",
+      "section": "7A",
+      "room_no": "AI09 1F25-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00604",
+      "day_of_week": 1,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "ML-II Lab B2 7A",
+      "section": "7A",
+      "room_no": "AI09 1F25-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00604",
+      "day_of_week": 2,
+      "time_slot": "11:45 - 12:40",
+      "subject_code": "Machine Learning-II",
+      "section": "",
+      "room_no": "AI09 1F25-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00604",
+      "day_of_week": 3,
+      "time_slot": "01:40 - 02:35",
+      "subject_code": "CV Elective 5A+5B",
+      "section": "5A/5B",
+      "room_no": "AI09 2F12/13-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00604",
+      "day_of_week": 3,
+      "time_slot": "02:35 - 03:30",
+      "subject_code": "CV Elective 5A+5B",
+      "section": "5A/5B",
+      "room_no": "AI09 2F12/13-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00604",
+      "day_of_week": 3,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "ML-II Lab B1 7A",
+      "section": "7A",
+      "room_no": "AI09 1F25-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00604",
+      "day_of_week": 3,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "ML-II Lab B1 7A",
+      "section": "7A",
+      "room_no": "AI09 1F25-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00604",
+      "day_of_week": 4,
+      "time_slot": "10:50 - 11:45",
+      "subject_code": "Machine Learning-II",
+      "section": "",
+      "room_no": "AI09 1F25-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00788",
+      "day_of_week": 3,
+      "time_slot": "03:30 - 04:25",
+      "subject_code": "EVS (online)",
+      "section": "5A",
+      "room_no": "AI09 2F14-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00788",
+      "day_of_week": 3,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "Environ Studies",
+      "section": "5A",
+      "room_no": "AI09 2F14-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00822",
+      "day_of_week": 0,
+      "time_slot": "01:40 - 02:35",
+      "subject_code": "DSA Lab (B1/B2)",
+      "section": "3A",
+      "room_no": "AI09 3F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00822",
+      "day_of_week": 0,
+      "time_slot": "02:35 - 03:30",
+      "subject_code": "DSA Lab (B1/B2)",
+      "section": "3A",
+      "room_no": "AI09 3F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00822",
+      "day_of_week": 0,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "SML Lab (B1)",
+      "section": "7A",
+      "room_no": "AI09 2F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00822",
+      "day_of_week": 0,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "SML Lab (B1)",
+      "section": "7A",
+      "room_no": "AI09 2F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00822",
+      "day_of_week": 1,
+      "time_slot": "01:40 - 02:35",
+      "subject_code": "Exploratory Data Analysis (elective)",
+      "section": "5A",
+      "room_no": "AI09 2F12-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00822",
+      "day_of_week": 1,
+      "time_slot": "01:40 - 02:35",
+      "subject_code": "Exploratory Data Analysis (elective)",
+      "section": "5B",
+      "room_no": "AI09 2F13-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00822",
+      "day_of_week": 1,
+      "time_slot": "02:35 - 03:30",
+      "subject_code": "Exploratory Data Analysis (elective)",
+      "section": "5A",
+      "room_no": "AI09 2F12-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00822",
+      "day_of_week": 1,
+      "time_slot": "02:35 - 03:30",
+      "subject_code": "Exploratory Data Analysis (elective)",
+      "section": "5B",
+      "room_no": "AI09 2F13-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00822",
+      "day_of_week": 1,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "DSA Lab (B1/B2)",
+      "section": "3A",
+      "room_no": "AI09 3F01-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00822",
+      "day_of_week": 1,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "DSA Lab (B1/B2)",
+      "section": "3A",
+      "room_no": "AI09 3F01-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00822",
+      "day_of_week": 1,
+      "time_slot": "11:45 - 12:40",
+      "subject_code": "Big Data Analytics (elective)",
+      "section": "7A",
+      "room_no": "AI09 1F25-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00822",
+      "day_of_week": 1,
+      "time_slot": "11:45 - 12:40",
+      "subject_code": "Big Data Analytics (elective)",
+      "section": "7B",
+      "room_no": "AI09 1F26-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00822",
+      "day_of_week": 2,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "SML Lab (B2)",
+      "section": "7A",
+      "room_no": "AI09 2F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00822",
+      "day_of_week": 2,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "SML Lab (B2)",
+      "section": "7A",
+      "room_no": "AI09 2F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00822",
+      "day_of_week": 2,
+      "time_slot": "10:50 - 11:45",
+      "subject_code": "DSA",
+      "section": "3A",
+      "room_no": "AI09 3F01-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00822",
+      "day_of_week": 2,
+      "time_slot": "11:45 - 12:40",
+      "subject_code": "DSA",
+      "section": "3A",
+      "room_no": "AI09 3F01-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00822",
+      "day_of_week": 2,
+      "time_slot": "11:45 - 12:40",
+      "subject_code": "Big Data Analytics (elective)",
+      "section": "7A",
+      "room_no": "AI09 1F25-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00822",
+      "day_of_week": 2,
+      "time_slot": "11:45 - 12:40",
+      "subject_code": "Big Data Analytics (elective)",
+      "section": "7B",
+      "room_no": "AI09 1F26-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00822",
+      "day_of_week": 3,
+      "time_slot": "01:40 - 02:35",
+      "subject_code": "Exploratory Data Analysis (elective)",
+      "section": "5A",
+      "room_no": "AI09 2F12-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00822",
+      "day_of_week": 3,
+      "time_slot": "02:35 - 03:30",
+      "subject_code": "Exploratory Data Analysis (elective)",
+      "section": "5B",
+      "room_no": "AI09 2F12-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00822",
+      "day_of_week": 3,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "ML-II Lab (B2)",
+      "section": "7B",
+      "room_no": "AI09 1F26-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00822",
+      "day_of_week": 3,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "ML-II Lab (B2)",
+      "section": "7B",
+      "room_no": "AI09 1F26-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00822",
+      "day_of_week": 3,
+      "time_slot": "10:50 - 11:45",
+      "subject_code": "DSA",
+      "section": "3A",
+      "room_no": "AI09 3F01-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00822",
+      "day_of_week": 3,
+      "time_slot": "11:45 - 12:40",
+      "subject_code": "Big Data Analytics (elective)",
+      "section": "7A",
+      "room_no": "AI09 1F25-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00822",
+      "day_of_week": 4,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "ML-II Lab (B1)",
+      "section": "7B",
+      "room_no": "AI09 1F26-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00822",
+      "day_of_week": 4,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "ML-II Lab (B1)",
+      "section": "7B",
+      "room_no": "AI09 1F26-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00822",
+      "day_of_week": 4,
+      "time_slot": "10:50 - 11:45",
+      "subject_code": "DSA Lab (B1/B2)",
+      "section": "3B",
+      "room_no": "AI09 3F03-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00822",
+      "day_of_week": 4,
+      "time_slot": "11:45 - 12:40",
+      "subject_code": "DSA Lab (B1/B2)",
+      "section": "3B",
+      "room_no": "AI09 3F03-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00822",
+      "day_of_week": 4,
+      "time_slot": "11:45 - 12:40",
+      "subject_code": "Big Data Analytics (elective)",
+      "section": "7B",
+      "room_no": "AI09 1F26-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00822",
+      "day_of_week": 5,
+      "time_slot": "10:50 - 11:45",
+      "subject_code": "DSA (SH)",
+      "section": "3A",
+      "room_no": "AI09 3F01-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00822",
+      "day_of_week": 5,
+      "time_slot": "11:45 - 12:40",
+      "subject_code": "DSA (SH)",
+      "section": "3A",
+      "room_no": "AI09 3F01-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00825",
+      "day_of_week": 0,
+      "time_slot": "01:40 - 02:35",
+      "subject_code": "DSA Lab 3A CSE DS",
+      "section": "3A",
+      "room_no": "AI09 3F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00825",
+      "day_of_week": 0,
+      "time_slot": "02:35 - 03:30",
+      "subject_code": "DSA Lab 3A CSE DS",
+      "section": "3A",
+      "room_no": "AI09 3F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00825",
+      "day_of_week": 0,
+      "time_slot": "10:50 - 11:45",
+      "subject_code": "Open Elective 7A",
+      "section": "7A",
+      "room_no": "AI09 2F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00825",
+      "day_of_week": 1,
+      "time_slot": "01:40 - 02:35",
+      "subject_code": "DSA 3A CSE DS",
+      "section": "3A",
+      "room_no": "AI09 3F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00825",
+      "day_of_week": 1,
+      "time_slot": "02:35 - 03:30",
+      "subject_code": "DSA 3A CSE DS",
+      "section": "3A",
+      "room_no": "AI09 3F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00825",
+      "day_of_week": 1,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "DSA Lab 3A AI ML",
+      "section": "3A",
+      "room_no": "AI09 3F01-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00825",
+      "day_of_week": 1,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "DSA Lab 3A AI ML",
+      "section": "3A",
+      "room_no": "AI09 3F01-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00825",
+      "day_of_week": 1,
+      "time_slot": "10:50 - 11:45",
+      "subject_code": "Open Elective 7A",
+      "section": "7A",
+      "room_no": "AI09 2F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00825",
+      "day_of_week": 2,
+      "time_slot": "01:40 - 02:35",
+      "subject_code": "Major Project-II 7A",
+      "section": "7A",
+      "room_no": "AI09 2F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00825",
+      "day_of_week": 2,
+      "time_slot": "02:35 - 03:30",
+      "subject_code": "Major Project-II 7A",
+      "section": "7A",
+      "room_no": "AI09 2F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00825",
+      "day_of_week": 2,
+      "time_slot": "03:30 - 04:25",
+      "subject_code": "Community Project 3A",
+      "section": "3A",
+      "room_no": "AI09 3F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00825",
+      "day_of_week": 2,
+      "time_slot": "04:25 - 05:20",
+      "subject_code": "Mini Project 5A",
+      "section": "5A",
+      "room_no": "AI09 2F14-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00825",
+      "day_of_week": 2,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "DSA 3B AI ML",
+      "section": "3B",
+      "room_no": "AI09 3F03-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00825",
+      "day_of_week": 2,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "NoSQL Databases 5A",
+      "section": "5A",
+      "room_no": "AI09 2F14-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00825",
+      "day_of_week": 2,
+      "time_slot": "10:50 - 11:45",
+      "subject_code": "Open Elective 7A",
+      "section": "7A",
+      "room_no": "AI09 2F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00825",
+      "day_of_week": 3,
+      "time_slot": "01:40 - 02:35",
+      "subject_code": "NoSQL Databases 5A",
+      "section": "5A",
+      "room_no": "AI09 2F14-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00825",
+      "day_of_week": 3,
+      "time_slot": "02:35 - 03:30",
+      "subject_code": "NoSQL Databases 5A",
+      "section": "5A",
+      "room_no": "AI09 2F14-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00825",
+      "day_of_week": 3,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "DSA 3B AI ML",
+      "section": "3B",
+      "room_no": "AI09 3F03-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00825",
+      "day_of_week": 3,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "DSA 3B AI ML",
+      "section": "3B",
+      "room_no": "AI09 3F03-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00825",
+      "day_of_week": 3,
+      "time_slot": "10:50 - 11:45",
+      "subject_code": "DSA 3A CSE DS",
+      "section": "3A",
+      "room_no": "AI09 3F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00825",
+      "day_of_week": 4,
+      "time_slot": "01:40 - 02:35",
+      "subject_code": "DSA SH 3A CSE DS",
+      "section": "3A",
+      "room_no": "AI09 3F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00825",
+      "day_of_week": 4,
+      "time_slot": "10:50 - 11:45",
+      "subject_code": "DSA Lab 3B AI ML",
+      "section": "3B",
+      "room_no": "AI09 3F03-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00825",
+      "day_of_week": 4,
+      "time_slot": "11:45 - 12:40",
+      "subject_code": "DSA Lab 3B AI ML",
+      "section": "3B",
+      "room_no": "AI09 3F03-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00825",
+      "day_of_week": 5,
+      "time_slot": "10:50 - 11:45",
+      "subject_code": "DSA SH 3A DS+3B AI",
+      "section": "3A/3B",
+      "room_no": "AI09 3F08/03-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI00825",
+      "day_of_week": 5,
+      "time_slot": "11:45 - 12:40",
+      "subject_code": "DSA SH 3A DS+3B AI",
+      "section": "3A/3B",
+      "room_no": "AI09 3F08/03-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01093",
+      "day_of_week": 0,
+      "time_slot": "03:30 - 04:25",
+      "subject_code": "AI_S",
+      "section": "",
+      "room_no": "4F03",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01093",
+      "day_of_week": 0,
+      "time_slot": "04:25 - 05:20",
+      "subject_code": "AI_P",
+      "section": "",
+      "room_no": "3F20",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01093",
+      "day_of_week": 0,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "AI_R",
+      "section": "",
+      "room_no": "4F02",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01093",
+      "day_of_week": 0,
+      "time_slot": "10:50 - 11:45",
+      "subject_code": "AI_Q",
+      "section": "",
+      "room_no": "4F01",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01093",
+      "day_of_week": 1,
+      "time_slot": "02:35 - 03:30",
+      "subject_code": "DV Lab 5DS B2",
+      "section": "5DS Batch 2",
+      "room_no": "",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01093",
+      "day_of_week": 1,
+      "time_slot": "03:30 - 04:25",
+      "subject_code": "DV Lab 5DS B2",
+      "section": "5DS Batch 2",
+      "room_no": "",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01093",
+      "day_of_week": 1,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "AI_R",
+      "section": "",
+      "room_no": "4F02",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01093",
+      "day_of_week": 2,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "AI_P",
+      "section": "",
+      "room_no": "3F20",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01093",
+      "day_of_week": 2,
+      "time_slot": "11:45 - 12:40",
+      "subject_code": "GDS",
+      "section": "",
+      "room_no": "",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01093",
+      "day_of_week": 3,
+      "time_slot": "01:40 - 02:35",
+      "subject_code": "Project Hour",
+      "section": "",
+      "room_no": "",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01093",
+      "day_of_week": 3,
+      "time_slot": "02:35 - 03:30",
+      "subject_code": "Project Hour",
+      "section": "",
+      "room_no": "",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01093",
+      "day_of_week": 3,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "DLRL Lab",
+      "section": "",
+      "room_no": "",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01093",
+      "day_of_week": 3,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "DLRL Lab",
+      "section": "",
+      "room_no": "",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01093",
+      "day_of_week": 3,
+      "time_slot": "10:50 - 11:45",
+      "subject_code": "AI_Q",
+      "section": "",
+      "room_no": "4F01",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01093",
+      "day_of_week": 3,
+      "time_slot": "11:45 - 12:40",
+      "subject_code": "AI_P",
+      "section": "",
+      "room_no": "3F20",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01093",
+      "day_of_week": 4,
+      "time_slot": "01:40 - 02:35",
+      "subject_code": "AI_R",
+      "section": "",
+      "room_no": "4F02",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01093",
+      "day_of_week": 4,
+      "time_slot": "02:35 - 03:30",
+      "subject_code": "AI_S",
+      "section": "",
+      "room_no": "4F03",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01093",
+      "day_of_week": 4,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "DLRL Lab",
+      "section": "",
+      "room_no": "",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01093",
+      "day_of_week": 4,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "DLRL Lab / GDS",
+      "section": "",
+      "room_no": "",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01093",
+      "day_of_week": 4,
+      "time_slot": "10:50 - 11:45",
+      "subject_code": "AI_Q",
+      "section": "",
+      "room_no": "4F01",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01093",
+      "day_of_week": 5,
+      "time_slot": "01:40 - 02:35",
+      "subject_code": "AI_Q",
+      "section": "",
+      "room_no": "4F01",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01093",
+      "day_of_week": 5,
+      "time_slot": "03:30 - 04:25",
+      "subject_code": "AI_P",
+      "section": "",
+      "room_no": "3F20",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01146",
+      "day_of_week": 0,
+      "time_slot": "02:35 - 03:30",
+      "subject_code": "ToC 5B",
+      "section": "5B",
+      "room_no": "AI09 2F13-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01146",
+      "day_of_week": 0,
+      "time_slot": "03:30 - 04:25",
+      "subject_code": "ToC 5B",
+      "section": "5B",
+      "room_no": "AI09 2F13-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01146",
+      "day_of_week": 0,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "SML Lab B1 7A",
+      "section": "7A",
+      "room_no": "AI09 2F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01146",
+      "day_of_week": 0,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "SML Lab B1 7A",
+      "section": "7A",
+      "room_no": "AI09 2F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01146",
+      "day_of_week": 0,
+      "time_slot": "10:50 - 11:45",
+      "subject_code": "ToC 5A",
+      "section": "5A",
+      "room_no": "AI09 2F12-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01146",
+      "day_of_week": 0,
+      "time_slot": "11:45 - 12:40",
+      "subject_code": "ToC 5A",
+      "section": "5A",
+      "room_no": "AI09 2F12-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01146",
+      "day_of_week": 1,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "ToC 5B",
+      "section": "5B",
+      "room_no": "AI09 2F13-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01146",
+      "day_of_week": 1,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "ToC 5B",
+      "section": "5B",
+      "room_no": "AI09 2F13-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01146",
+      "day_of_week": 2,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "SML Lab B2 7A",
+      "section": "7A",
+      "room_no": "AI09 2F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01146",
+      "day_of_week": 2,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "SML Lab B2 7A",
+      "section": "7A",
+      "room_no": "AI09 2F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01146",
+      "day_of_week": 2,
+      "time_slot": "10:50 - 11:45",
+      "subject_code": "Operating Systems 3B",
+      "section": "3B",
+      "room_no": "AI09 3F03-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01146",
+      "day_of_week": 2,
+      "time_slot": "11:45 - 12:40",
+      "subject_code": "ToC 5A",
+      "section": "5A",
+      "room_no": "AI09 2F12-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01146",
+      "day_of_week": 3,
+      "time_slot": "01:40 - 02:35",
+      "subject_code": "Operating Systems 3B",
+      "section": "3B",
+      "room_no": "AI09 3F03-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01146",
+      "day_of_week": 3,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "DLRL Lab B1 7B",
+      "section": "7B",
+      "room_no": "AI09 1F26-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01146",
+      "day_of_week": 3,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "DLRL Lab B1 7B",
+      "section": "7B",
+      "room_no": "AI09 1F26-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01146",
+      "day_of_week": 3,
+      "time_slot": "10:50 - 11:45",
+      "subject_code": "ToC 5A",
+      "section": "5A",
+      "room_no": "AI09 2F12-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01146",
+      "day_of_week": 4,
+      "time_slot": "02:35 - 03:30",
+      "subject_code": "Operating Systems 3B",
+      "section": "3B",
+      "room_no": "AI09 3F03-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01146",
+      "day_of_week": 4,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "DLRL Lab B2 7B",
+      "section": "7B",
+      "room_no": "AI09 1F26-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01146",
+      "day_of_week": 4,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "DLRL Lab B2 7B",
+      "section": "7B",
+      "room_no": "AI09 1F26-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01146",
+      "day_of_week": 4,
+      "time_slot": "10:50 - 11:45",
+      "subject_code": "ToC 5A",
+      "section": "5A",
+      "room_no": "AI09 2F12-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01146",
+      "day_of_week": 4,
+      "time_slot": "11:45 - 12:40",
+      "subject_code": "ToC 5B",
+      "section": "5B",
+      "room_no": "AI09 2F13-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01146",
+      "day_of_week": 5,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "OS SH 3B",
+      "section": "3B",
+      "room_no": "AI09 3F03-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01146",
+      "day_of_week": 5,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "OS SH 3B",
+      "section": "3B",
+      "room_no": "AI09 3F03-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01204",
+      "day_of_week": 0,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "Machine Learning-II",
+      "section": "7B",
+      "room_no": "AI09 1F26-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01204",
+      "day_of_week": 1,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "Machine Learning-II",
+      "section": "7B",
+      "room_no": "AI09 1F26-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01204",
+      "day_of_week": 2,
+      "time_slot": "11:45 - 12:40",
+      "subject_code": "Machine Learning-II",
+      "section": "7B",
+      "room_no": "AI09 1F26-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01204",
+      "day_of_week": 3,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "ML-II Lab (B2)",
+      "section": "7B",
+      "room_no": "AI09 1F26-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01204",
+      "day_of_week": 3,
+      "time_slot": "10:50 - 11:45",
+      "subject_code": "ML-II Lab (B2)",
+      "section": "7B",
+      "room_no": "AI09 1F26-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01204",
+      "day_of_week": 4,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "ML-II Lab (B1)",
+      "section": "7B",
+      "room_no": "AI09 1F26-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01204",
+      "day_of_week": 4,
+      "time_slot": "10:50 - 11:45",
+      "subject_code": "ML-II Lab (B1)",
+      "section": "7B",
+      "room_no": "AI09 1F26-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01336",
+      "day_of_week": 0,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "Research Method IPR",
+      "section": "5A",
+      "room_no": "AI09 2F12-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01336",
+      "day_of_week": 2,
+      "time_slot": "01:40 - 02:35",
+      "subject_code": "RMIPR (online)",
+      "section": "5A",
+      "room_no": "AI09 2F12-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01336",
+      "day_of_week": 2,
+      "time_slot": "02:35 - 03:30",
+      "subject_code": "RMIPR (online)",
+      "section": "5A",
+      "room_no": "AI09 2F12-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01370",
+      "day_of_week": 2,
+      "time_slot": "02:35 - 03:30",
+      "subject_code": "RMIPR (offline)",
+      "section": "5A",
+      "room_no": "AI09 2F14-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01370",
+      "day_of_week": 2,
+      "time_slot": "03:30 - 04:25",
+      "subject_code": "RMIPR (online)",
+      "section": "5A",
+      "room_no": "AI09 2F14-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01370",
+      "day_of_week": 3,
+      "time_slot": "04:25 - 05:20",
+      "subject_code": "RMIPR (online)",
+      "section": "5A",
+      "room_no": "AI09 2F14-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01515",
+      "day_of_week": 0,
+      "time_slot": "01:40 - 02:35",
+      "subject_code": "SEPM 5B AI ML",
+      "section": "5B",
+      "room_no": "AI09 2F13-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01515",
+      "day_of_week": 0,
+      "time_slot": "10:50 - 11:45",
+      "subject_code": "SEPM 5A CSE DS",
+      "section": "5A",
+      "room_no": "AI09 2F14-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01515",
+      "day_of_week": 1,
+      "time_slot": "02:35 - 03:30",
+      "subject_code": "SEPM 5B AI ML",
+      "section": "5B",
+      "room_no": "AI09 2F13-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01515",
+      "day_of_week": 1,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "SEPM 5A CSE DS",
+      "section": "5A",
+      "room_no": "AI09 2F14-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01515",
+      "day_of_week": 1,
+      "time_slot": "11:45 - 12:40",
+      "subject_code": "SEPM 5A AI ML",
+      "section": "5A",
+      "room_no": "AI09 2F12-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01515",
+      "day_of_week": 2,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "CN Lab B1 5B",
+      "section": "5B",
+      "room_no": "AI09 2F13-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01515",
+      "day_of_week": 2,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "CN Lab B1 5B",
+      "section": "5B",
+      "room_no": "AI09 2F13-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01515",
+      "day_of_week": 3,
+      "time_slot": "03:30 - 04:25",
+      "subject_code": "DV Lab 5B",
+      "section": "5B",
+      "room_no": "AI09 2F13-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01515",
+      "day_of_week": 3,
+      "time_slot": "04:25 - 05:20",
+      "subject_code": "DV Lab 5B",
+      "section": "5B",
+      "room_no": "AI09 2F13-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01515",
+      "day_of_week": 3,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "SEPM 5A CSE DS",
+      "section": "5A",
+      "room_no": "AI09 2F14-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01515",
+      "day_of_week": 3,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "SEPM 5A AI ML",
+      "section": "5A",
+      "room_no": "AI09 2F12-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01515",
+      "day_of_week": 3,
+      "time_slot": "11:45 - 12:40",
+      "subject_code": "SEPM 5B AI ML",
+      "section": "5B",
+      "room_no": "AI09 2F13-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01515",
+      "day_of_week": 4,
+      "time_slot": "01:40 - 02:35",
+      "subject_code": "DV Lab 5A",
+      "section": "5A",
+      "room_no": "AI09 2F12-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01515",
+      "day_of_week": 4,
+      "time_slot": "02:35 - 03:30",
+      "subject_code": "DV Lab 5A",
+      "section": "5A",
+      "room_no": "AI09 2F12-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01515",
+      "day_of_week": 4,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "CN Lab B2 5B",
+      "section": "5B",
+      "room_no": "AI09 2F13-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01515",
+      "day_of_week": 4,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "CN Lab B2 5B",
+      "section": "5B",
+      "room_no": "AI09 2F13-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01515",
+      "day_of_week": 4,
+      "time_slot": "11:45 - 12:40",
+      "subject_code": "SEPM 5A AI ML",
+      "section": "5A",
+      "room_no": "AI09 2F12-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01531",
+      "day_of_week": 0,
+      "time_slot": "01:40 - 02:35",
+      "subject_code": "CN Lab (B1)",
+      "section": "5A",
+      "room_no": "AI09 2F14-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01531",
+      "day_of_week": 0,
+      "time_slot": "02:35 - 03:30",
+      "subject_code": "CN Lab (B1)",
+      "section": "5A",
+      "room_no": "AI09 2F14-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01531",
+      "day_of_week": 1,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "DLRL Lab (B1)",
+      "section": "7A",
+      "room_no": "AI09 1F25-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01531",
+      "day_of_week": 1,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "DLRL Lab (B1)",
+      "section": "7A",
+      "room_no": "AI09 1F25-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01531",
+      "day_of_week": 1,
+      "time_slot": "10:50 - 11:45",
+      "subject_code": "CN Lab (B2)",
+      "section": "5A",
+      "room_no": "AI09 2F14-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01531",
+      "day_of_week": 1,
+      "time_slot": "11:45 - 12:40",
+      "subject_code": "CN Lab (B2)",
+      "section": "5A",
+      "room_no": "AI09 2F14-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01531",
+      "day_of_week": 2,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "Operating Systems",
+      "section": "3A",
+      "room_no": "AI09 3F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01531",
+      "day_of_week": 2,
+      "time_slot": "11:45 - 12:40",
+      "subject_code": "Operating Systems",
+      "section": "3A",
+      "room_no": "AI09 3F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01531",
+      "day_of_week": 3,
+      "time_slot": "01:40 - 02:35",
+      "subject_code": "Project Mgmt with Git (lab)",
+      "section": "3A",
+      "room_no": "AI09 3F01-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01531",
+      "day_of_week": 3,
+      "time_slot": "02:35 - 03:30",
+      "subject_code": "Project Mgmt with Git (lab)",
+      "section": "3A",
+      "room_no": "AI09 3F01-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01531",
+      "day_of_week": 3,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "DLRL Lab (B2)",
+      "section": "7A",
+      "room_no": "AI09 1F25-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01531",
+      "day_of_week": 3,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "DLRL Lab (B2)",
+      "section": "7A",
+      "room_no": "AI09 1F25-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01531",
+      "day_of_week": 3,
+      "time_slot": "11:45 - 12:40",
+      "subject_code": "Operating Systems",
+      "section": "3A",
+      "room_no": "AI09 3F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01531",
+      "day_of_week": 4,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "Project Mgmt with Git (lab)",
+      "section": "3A",
+      "room_no": "AI09 3F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01531",
+      "day_of_week": 4,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "Project Mgmt with Git (lab)",
+      "section": "3A",
+      "room_no": "AI09 3F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01531",
+      "day_of_week": 5,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "OS (SH)",
+      "section": "3A",
+      "room_no": "AI09 3F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01531",
+      "day_of_week": 5,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "OS (SH)",
+      "section": "3A",
+      "room_no": "AI09 3F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01564",
+      "day_of_week": 2,
+      "time_slot": "02:35 - 03:30",
+      "subject_code": "RMIPR (online)",
+      "section": "5B",
+      "room_no": "AI09 2F13-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01564",
+      "day_of_week": 2,
+      "time_slot": "03:30 - 04:25",
+      "subject_code": "RMIPR (online)",
+      "section": "5B",
+      "room_no": "AI09 2F13-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01564",
+      "day_of_week": 3,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "Research Method IPR",
+      "section": "5B",
+      "room_no": "AI09 2F13-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01587",
+      "day_of_week": 0,
+      "time_slot": "01:40 - 02:35",
+      "subject_code": "EDA Lab 3B",
+      "section": "3B",
+      "room_no": "AI09 3F03-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01587",
+      "day_of_week": 0,
+      "time_slot": "02:35 - 03:30",
+      "subject_code": "EDA Lab 3B",
+      "section": "3B",
+      "room_no": "AI09 3F03-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01587",
+      "day_of_week": 0,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "Computer Networks 5B",
+      "section": "5B",
+      "room_no": "AI09 2F13-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01587",
+      "day_of_week": 1,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "Python Prog IBBTT305",
+      "section": "3rd Sem",
+      "room_no": "4F26",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01587",
+      "day_of_week": 2,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "CN Lab B1 5B",
+      "section": "5B",
+      "room_no": "AI09 2F13-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01587",
+      "day_of_week": 2,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "CN Lab B1 5B",
+      "section": "5B",
+      "room_no": "AI09 2F13-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01587",
+      "day_of_week": 3,
+      "time_slot": "02:35 - 03:30",
+      "subject_code": "Python Prog IBBTT305",
+      "section": "3rd Sem",
+      "room_no": "4F26",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01587",
+      "day_of_week": 3,
+      "time_slot": "03:30 - 04:25",
+      "subject_code": "Python Prog IBBTT305",
+      "section": "3rd Sem",
+      "room_no": "4F26",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01587",
+      "day_of_week": 3,
+      "time_slot": "10:50 - 11:45",
+      "subject_code": "Computer Networks 5B",
+      "section": "5B",
+      "room_no": "AI09 2F13-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01587",
+      "day_of_week": 4,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "CN Lab B2 5B",
+      "section": "5B",
+      "room_no": "AI09 2F13-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01587",
+      "day_of_week": 4,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "CN Lab B2 5B",
+      "section": "5B",
+      "room_no": "AI09 2F13-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01587",
+      "day_of_week": 4,
+      "time_slot": "10:50 - 11:45",
+      "subject_code": "Computer Networks 5B",
+      "section": "5B",
+      "room_no": "AI09 2F13-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01597",
+      "day_of_week": 0,
+      "time_slot": "01:40 - 02:35",
+      "subject_code": "DDCO 3A AI & ML",
+      "section": "3A",
+      "room_no": "AI09 3F01-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01597",
+      "day_of_week": 0,
+      "time_slot": "02:35 - 03:30",
+      "subject_code": "DDCO 3A AI & ML",
+      "section": "3A",
+      "room_no": "AI09 3F01-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01597",
+      "day_of_week": 0,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "DDCO 3B AI & ML",
+      "section": "3B",
+      "room_no": "AI09 3F03-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01597",
+      "day_of_week": 0,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "DDCO 3B AI & ML",
+      "section": "3B",
+      "room_no": "AI09 3F03-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01597",
+      "day_of_week": 0,
+      "time_slot": "10:50 - 11:45",
+      "subject_code": "DDCO 3A CSE DS",
+      "section": "3A",
+      "room_no": "AI09 3F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01597",
+      "day_of_week": 0,
+      "time_slot": "11:45 - 12:40",
+      "subject_code": "DDCO 3A CSE DS",
+      "section": "3A",
+      "room_no": "AI09 3F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01597",
+      "day_of_week": 1,
+      "time_slot": "01:40 - 02:35",
+      "subject_code": "DDCO 3A AI & ML",
+      "section": "3A",
+      "room_no": "AI09 3F01-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01597",
+      "day_of_week": 1,
+      "time_slot": "02:35 - 03:30",
+      "subject_code": "DDCO 3A AI & ML",
+      "section": "3A",
+      "room_no": "AI09 3F01-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01597",
+      "day_of_week": 1,
+      "time_slot": "03:30 - 04:25",
+      "subject_code": "DDCO SH 3A DS+AI",
+      "section": "3A",
+      "room_no": "AI09 3F08/01-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01597",
+      "day_of_week": 1,
+      "time_slot": "04:25 - 05:20",
+      "subject_code": "DDCO SH 3B AI & ML",
+      "section": "3B",
+      "room_no": "AI09 3F03-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01597",
+      "day_of_week": 1,
+      "time_slot": "08:45 - 09:40",
+      "subject_code": "DDCO 3B AI & ML",
+      "section": "3B",
+      "room_no": "AI09 3F03-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01597",
+      "day_of_week": 1,
+      "time_slot": "09:40 - 10:35",
+      "subject_code": "DDCO 3B AI & ML",
+      "section": "3B",
+      "room_no": "AI09 3F03-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01597",
+      "day_of_week": 1,
+      "time_slot": "10:50 - 11:45",
+      "subject_code": "DDCO 3A CSE DS",
+      "section": "3A",
+      "room_no": "AI09 3F08-LH",
+      "is_busy": true
+    },
+    {
+      "faculty_id": "AI01597",
+      "day_of_week": 1,
+      "time_slot": "11:45 - 12:40",
+      "subject_code": "DDCO 3A CSE DS",
+      "section": "3A",
+      "room_no": "AI09 3F08-LH",
+      "is_busy": true
+    }
+  ]
+}
